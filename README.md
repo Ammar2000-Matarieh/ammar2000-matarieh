@@ -58,9 +58,6 @@ I'm **Ammar Matarieh**, a passionate developer specializing in cross-platform mo
   <a href="https://www.linkedin.com/in/ammar-matarieh/" target="_blank" rel="noreferrer">
     <img src="https://img.icons8.com/fluency/48/000000/linkedin.png" alt="LinkedIn" width="40" height="40"/>
   </a>
-  <a href="https://twitter.com/yourhandle" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/fluency/48/000000/twitter.png" alt="Twitter" width="40" height="40"/>
-  </a>
   <a href="https://github.com/Ammar2000-Matarieh" target="_blank" rel="noreferrer">
     <img src="https://img.icons8.com/fluency/48/000000/github.png" alt="GitHub" width="40" height="40"/>
   </a>
